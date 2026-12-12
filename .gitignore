@@ -1,0 +1,10 @@
+.Rhistory
+.RData
+.Ruserdata
+.Rproj.user/
+.Renviron
+data/raw_fastq/
+data/filtered_*/
+data/silva*.fa.gz
+output/cache_*/
+app/rsconnect/
